@@ -6,6 +6,7 @@ public class demo {
 		Scanner sc = new Scanner(System.in);
 		System.out.println("Enter the number ");
 		String s ="sumanthreddy";
+		bye b = 1;
 		int c = 10;
 		int n = sc.nextInt();
 		for (int i = 1; i<=n; i++) {
